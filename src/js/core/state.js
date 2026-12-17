@@ -46,6 +46,7 @@ export function createState({ bus, config }) {
       thema: pick(THEME_VALUES, resolveThemaKey(src.thema), base.thema),
       voice: typeof src.voice === "string" ? src.voice : String(base.voice || ""),
       rate: clampRate(src.rate, base.rate),
+      openGroup: Number.isInteger(src.openGroup) && src.openGroup >= -1 ? src.openGroup : Number(base.openGroup ?? 0),
       allVoices: typeof src.allVoices === "boolean" ? src.allVoices : Boolean(base.allVoices),
     };
   }

@@ -36,16 +36,17 @@ function rowHtml(r, id) {
 const singleIpa = (ipa) => (/^\/[^/\s,()↔]+\/$/.test(ipa) ? ipa.slice(1, -1) : "");
 const plain = (ipa) => ipa.replace(/[ːˈ]/g, "").replace("ɦ", "h");
 
-export function createSounds(ctx, speech) {
+export function createSounds(ctx, speech, { onChange }) {
   const E = ctx.elements;
   // "letters|sound" -> row (the first one)
   const rowIndex = new Map();
+  let openGroup = 0;
+  let groupCount = 0;
 
   function render(groups) {
-    const nav = [];
     const out = groups.map((g, gi) => {
       const id = `group${gi}`;
-      nav.push(`<a class="group-link" href="#${id}" data-target="${id}">${esc(g.title)}</a>`);
+      const count = g.sections.reduce((n, sec) => n + sec.rows.length, 0);
       const sections = g.sections
         .map(
           (s, si) =>
@@ -55,7 +56,7 @@ export function createSounds(ctx, speech) {
             `<div class="sound-card">${s.rows.map((r, ri) => rowHtml(r, `row-${gi}-${si}-${ri}`)).join("")}</div></div>`,
         )
         .join("");
-      return `<section class="sound-group" id="${id}"><h2 class="sound-group-title"><button type="button" class="group-toggle" aria-expanded="true" aria-controls="${id}-body"><span class="group-chevron" aria-hidden="true"></span>${esc(g.title)}</button></h2><div class="sound-group-body" id="${id}-body">${g.intro ? `<p class="sound-group-intro">${esc(g.intro)}</p>` : ""}${sections}</div></section>`;
+      return `<section class="sound-group" id="${id}"><h2 class="sound-group-title"><button type="button" class="group-toggle" aria-expanded="true" aria-controls="${id}-body"><span class="group-chevron" aria-hidden="true"></span>${esc(g.title)}<span class="group-count">${count}</span></button></h2><div class="sound-group-body" id="${id}-body">${g.intro ? `<p class="sound-group-intro">${esc(g.intro)}</p>` : ""}${sections}</div></section>`;
     });
     rowIndex.clear();
     groups.forEach((g, gi) =>
@@ -70,24 +71,52 @@ export function createSounds(ctx, speech) {
         }),
       ),
     );
-    E.groupNav.innerHTML = nav.join("");
-    E.groupNav.dispatchEvent(new Event("scroll"));
     E.soundPanel.innerHTML = out.join("");
+    groupCount = groups.length;
+    showOpenGroup();
   }
 
   // The row of the table for a group of letters and its sound
   const findRow = (letters, ipa) => rowIndex.get(`${letters}|${plain(ipa)}`) || null;
 
-  function setCollapsed(group, collapsed) {
-    group.classList.toggle("collapsed", collapsed);
-    group.querySelector(".group-toggle")?.setAttribute("aria-expanded", String(!collapsed));
+  const groupEls = () => [...E.soundPanel.querySelectorAll(".sound-group")];
+
+  // Only one group is open at a time (-1: all closed)
+  function showOpenGroup() {
+    groupEls().forEach((g, i) => {
+      const open = i === openGroup;
+      g.classList.toggle("collapsed", !open);
+      g.querySelector(".group-toggle")?.setAttribute("aria-expanded", String(open));
+    });
   }
+
+  // The page scrolls by steps (CSS scroll-snap): they are switched off for the jump to the group
+  function scrollToGroup(group) {
+    const container = document.getElementById("scrollContainer");
+    if (!group || !container) return group?.scrollIntoView({ block: "start" });
+    container.style.scrollSnapType = "none";
+    group.scrollIntoView({ block: "start" });
+    // The steps come back after the layout has settled
+    requestAnimationFrame(() => requestAnimationFrame(() => (container.style.scrollSnapType = "")));
+  }
+
+  function setOpenGroup(index, { scroll = false, save = true } = {}) {
+    openGroup = index >= 0 && index < groupCount ? index : -1;
+    showOpenGroup();
+    if (scroll && openGroup >= 0) scrollToGroup(groupEls()[openGroup]);
+    if (save) onChange();
+  }
+
+  const apply = (s) => {
+    openGroup = Number.isInteger(s.openGroup) ? s.openGroup : 0;
+    showOpenGroup();
+  };
 
   function showRow(id) {
     const row = document.getElementById(id);
     if (!row) return;
-    const group = row.closest(".sound-group");
-    if (group) setCollapsed(group, false);
+    const index = groupEls().indexOf(row.closest(".sound-group"));
+    if (index >= 0 && index !== openGroup) setOpenGroup(index);
     row.scrollIntoView({ block: "center", behavior: "smooth" });
     row.classList.remove("flash");
     void row.offsetWidth;
@@ -109,50 +138,18 @@ export function createSounds(ctx, speech) {
     ctx.loadError = t.loadErrorText;
   }
 
-  // Small arrows appear on the side where links are scrolled out of view
-  function setupNavArrows() {
-    const nav = E.groupNav;
-    const [start, end] = E.groupNavWrap.querySelectorAll(".nav-arrow");
-    const update = () => {
-      const max = nav.scrollWidth - nav.clientWidth;
-      const pos = Math.abs(nav.scrollLeft);
-      start.hidden = pos <= 1;
-      end.hidden = max - pos <= 1;
-    };
-    const step = (dir) => {
-      const rtl = getComputedStyle(nav).direction === "rtl";
-      nav.scrollBy({ left: dir * (rtl ? -1 : 1) * nav.clientWidth * 0.7, behavior: "smooth" });
-    };
-    start.addEventListener("click", () => step(-1));
-    end.addEventListener("click", () => step(1));
-    nav.addEventListener("scroll", update, { passive: true });
-    new ResizeObserver(update).observe(nav);
-    update();
-  }
-
   async function init() {
     E.soundPanel.addEventListener("click", (e) => {
       const toggle = e.target.closest(".group-toggle");
       if (toggle) {
-        const group = toggle.closest(".sound-group");
-        return setCollapsed(group, !group.classList.contains("collapsed"));
+        const index = groupEls().indexOf(toggle.closest(".sound-group"));
+        return setOpenGroup(index === openGroup ? -1 : index, { scroll: index !== openGroup });
       }
       const word = e.target.closest(".word");
       if (word) return speech.playOne(word);
       const play = e.target.closest(".play-row");
       if (play) speech.playRow([...play.parentNode.querySelectorAll(".word")], play);
     });
-    setupNavArrows();
-    E.groupNav.addEventListener("click", (e) => {
-      const link = e.target.closest(".group-link");
-      if (!link) return;
-      e.preventDefault();
-      const group = document.getElementById(link.dataset.target);
-      if (!group) return;
-      setCollapsed(group, false);
-      group.scrollIntoView({ block: "start" });
-    });
-
     try {
       const res = await fetch(SOUNDS_URL);
       if (!res.ok) throw new Error(`${SOUNDS_URL}: ${res.status}`);
@@ -165,5 +162,5 @@ export function createSounds(ctx, speech) {
     }
   }
 
-  return { init, updateTexts, findRow, showRow };
+  return { init, apply, updateTexts, findRow, showRow, getOpenGroup: () => openGroup };
 }

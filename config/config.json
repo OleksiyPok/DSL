@@ -2,7 +2,8 @@
   "uiLang": "nl",
   "thema": "theme-warmorange-normal",
   "voice": "",
-  "rate": 1,
+  "rate": 0.9,
   "allVoices": false,
+  "openGroup": 0,
   "developerMode": false
 }

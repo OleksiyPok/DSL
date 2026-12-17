@@ -11,8 +11,7 @@
 .sound-row[hidden],
 .sound-section[hidden],
 .sound-group[hidden],
-.empty-text[hidden],
-.group-nav-wrap[hidden] {
+.empty-text[hidden] {
   display: none;
 }
 .legend {
@@ -21,79 +20,13 @@
   font-size: 0.9em;
   color: var(--text-muted);
 }
-.group-nav-wrap {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  width: 100%;
-  margin-top: var(--block-gap);
-}
-.group-nav {
-  display: flex;
-  flex: 1;
-  min-width: 0;
-  gap: 6px;
-  overflow-x: auto;
-  scrollbar-width: none;
-}
-.group-nav::-webkit-scrollbar {
-  display: none;
-}
-.nav-arrow {
-  flex: none;
-  width: 22px;
-  height: 26px;
-  padding: 0;
-  max-width: none;
-  background: none;
-  border: 0;
-  cursor: pointer;
-}
-.nav-arrow[hidden] {
-  display: none;
-}
-.nav-arrow::before {
-  content: "";
-  display: block;
-  margin: auto;
-  border-style: solid;
-  border-width: 5px 0 5px 7px;
-  border-color: transparent transparent transparent var(--primary-border);
-}
-.nav-arrow-start::before {
-  border-width: 5px 7px 5px 0;
-  border-color: transparent var(--primary-border) transparent transparent;
-}
-[dir="rtl"] .nav-arrow-start::before {
-  border-width: 5px 0 5px 7px;
-  border-color: transparent transparent transparent var(--primary-border);
-}
-[dir="rtl"] .nav-arrow-end::before {
-  border-width: 5px 7px 5px 0;
-  border-color: transparent var(--primary-border) transparent transparent;
-}
-.group-link {
-  flex: none;
-  white-space: nowrap;
-  padding: 3px 11px;
-  font-size: 0.85em;
-  color: var(--text-color);
-  text-decoration: none;
-  background: var(--primary-bg);
-  border: 1px solid var(--primary-border);
-  border-radius: 999px;
-}
-@media (hover: hover) {
-  .group-link:hover {
-    background: var(--primary-bg-hover);
-  }
-}
 .sound-panel {
   width: 100%;
   margin-top: var(--block-gap);
 }
 .sound-group-title {
-  margin: 28px 0 2px;
+  margin: 14px 0 2px;
+  border-bottom: 1px solid var(--primary-border);
   font-size: 1.3em;
   text-shadow: none;
 }
@@ -113,6 +46,15 @@
   font: inherit;
   text-align: start;
   cursor: pointer;
+}
+.group-count {
+  margin-inline-start: auto;
+  padding: 0 8px;
+  font-size: 0.7em;
+  font-weight: normal;
+  color: var(--text-muted);
+  border: 1px solid var(--primary-border);
+  border-radius: 999px;
 }
 .group-chevron {
   flex: none;

@@ -1,7 +1,7 @@
 // Constants and the default settings (config/config.json).
 
 // Shown on the main screen (change it with every change of the app)
-export const APP_VERSION = "0.5.1";
+export const APP_VERSION = "0.7.1";
 
 // Key of the saved settings in localStorage
 export const STORAGE_KEY = "DSL-settings";
@@ -10,21 +10,7 @@ export const STORAGE_KEY = "DSL-settings";
 export const HELP_DIR = "docs/help/";
 
 // Languages of the help pages (docs/help/help.<lang>.html); a missing page is replaced by the English one
-export const HELP_LANGS = [
-  "ar",
-  "cs",
-  "de",
-  "en",
-  "es",
-  "fr",
-  "it",
-  "nl",
-  "pl",
-  "pt",
-  "ru",
-  "tr",
-  "uk",
-];
+export const HELP_LANGS = ["ar", "cs", "de", "en", "es", "fr", "it", "nl", "pl", "pt", "ru", "tr", "uk"];
 
 // Language chosen in the help window
 export const HELP_LANGUAGE_KEY = "DSL-help-language";

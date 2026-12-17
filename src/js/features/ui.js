@@ -29,7 +29,7 @@ export function createUI({ bus, store, config, langLoader, utils }) {
 
   const theme = createTheme(ctx);
   const speech = createSpeech(ctx, { onChange: saveFromUI });
-  const sounds = createSounds(ctx, speech);
+  const sounds = createSounds(ctx, speech, { onChange: saveFromUI });
   const lookup = createLookup(ctx, speech, sounds);
   const help = createHelp(ctx);
   const labels = createUiLabels(ctx);
@@ -53,6 +53,7 @@ export function createUI({ bus, store, config, langLoader, utils }) {
     elements.uiLangSelect.value = s.uiLang;
     theme.applyThemeFromSettings({ thema: s.thema });
     speech.apply(s);
+    sounds.apply(s);
     updateUILabels(s.uiLang);
   }
 
@@ -64,6 +65,7 @@ export function createUI({ bus, store, config, langLoader, utils }) {
       voice: speech.getVoiceName(),
       rate: speech.getRate(),
       allVoices: speech.getAllVoices(),
+      openGroup: sounds.getOpenGroup(),
     };
   }
 
