@@ -10,7 +10,21 @@ export const STORAGE_KEY = "DSL-settings";
 export const HELP_DIR = "docs/help/";
 
 // Languages of the help pages (docs/help/help.<lang>.html); a missing page is replaced by the English one
-export const HELP_LANGS = ["ar", "cs", "de", "en", "es", "fr", "it", "nl", "pl", "pt", "ru", "tr", "uk"];
+export const HELP_LANGS = [
+  "ar",
+  "cs",
+  "de",
+  "en",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "pl",
+  "pt",
+  "ru",
+  "tr",
+  "uk",
+];
 
 // Language chosen in the help window
 export const HELP_LANGUAGE_KEY = "DSL-help-language";

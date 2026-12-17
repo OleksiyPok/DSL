@@ -35,6 +35,7 @@ export const SELECTORS = {
   lookupResult: "#lookupResult",
   notice: "#notice",
   groupNav: "#groupNav",
+  groupNavWrap: "#groupNavWrap",
   legendText: "#legendText",
   soundPanel: "#soundPanel",
   emptyText: "#emptyText",

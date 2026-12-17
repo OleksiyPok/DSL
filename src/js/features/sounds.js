@@ -71,6 +71,7 @@ export function createSounds(ctx, speech) {
       ),
     );
     E.groupNav.innerHTML = nav.join("");
+    E.groupNav.dispatchEvent(new Event("scroll"));
     E.soundPanel.innerHTML = out.join("");
   }
 
@@ -108,6 +109,27 @@ export function createSounds(ctx, speech) {
     ctx.loadError = t.loadErrorText;
   }
 
+  // Small arrows appear on the side where links are scrolled out of view
+  function setupNavArrows() {
+    const nav = E.groupNav;
+    const [start, end] = E.groupNavWrap.querySelectorAll(".nav-arrow");
+    const update = () => {
+      const max = nav.scrollWidth - nav.clientWidth;
+      const pos = Math.abs(nav.scrollLeft);
+      start.hidden = pos <= 1;
+      end.hidden = max - pos <= 1;
+    };
+    const step = (dir) => {
+      const rtl = getComputedStyle(nav).direction === "rtl";
+      nav.scrollBy({ left: dir * (rtl ? -1 : 1) * nav.clientWidth * 0.7, behavior: "smooth" });
+    };
+    start.addEventListener("click", () => step(-1));
+    end.addEventListener("click", () => step(1));
+    nav.addEventListener("scroll", update, { passive: true });
+    new ResizeObserver(update).observe(nav);
+    update();
+  }
+
   async function init() {
     E.soundPanel.addEventListener("click", (e) => {
       const toggle = e.target.closest(".group-toggle");
@@ -120,6 +142,7 @@ export function createSounds(ctx, speech) {
       const play = e.target.closest(".play-row");
       if (play) speech.playRow([...play.parentNode.querySelectorAll(".word")], play);
     });
+    setupNavArrows();
     E.groupNav.addEventListener("click", (e) => {
       const link = e.target.closest(".group-link");
       if (!link) return;

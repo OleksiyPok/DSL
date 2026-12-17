@@ -12,7 +12,7 @@
 .sound-section[hidden],
 .sound-group[hidden],
 .empty-text[hidden],
-.group-nav[hidden] {
+.group-nav-wrap[hidden] {
   display: none;
 }
 .legend {
@@ -21,14 +21,60 @@
   font-size: 0.9em;
   color: var(--text-muted);
 }
-.group-nav {
+.group-nav-wrap {
   display: flex;
-  flex-wrap: wrap;
+  align-items: center;
   gap: 6px;
   width: 100%;
   margin-top: var(--block-gap);
 }
+.group-nav {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  gap: 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.group-nav::-webkit-scrollbar {
+  display: none;
+}
+.nav-arrow {
+  flex: none;
+  width: 22px;
+  height: 26px;
+  padding: 0;
+  max-width: none;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+.nav-arrow[hidden] {
+  display: none;
+}
+.nav-arrow::before {
+  content: "";
+  display: block;
+  margin: auto;
+  border-style: solid;
+  border-width: 5px 0 5px 7px;
+  border-color: transparent transparent transparent var(--primary-border);
+}
+.nav-arrow-start::before {
+  border-width: 5px 7px 5px 0;
+  border-color: transparent var(--primary-border) transparent transparent;
+}
+[dir="rtl"] .nav-arrow-start::before {
+  border-width: 5px 0 5px 7px;
+  border-color: transparent transparent transparent var(--primary-border);
+}
+[dir="rtl"] .nav-arrow-end::before {
+  border-width: 5px 7px 5px 0;
+  border-color: transparent var(--primary-border) transparent transparent;
+}
 .group-link {
+  flex: none;
+  white-space: nowrap;
   padding: 3px 11px;
   font-size: 0.85em;
   color: var(--text-color);
