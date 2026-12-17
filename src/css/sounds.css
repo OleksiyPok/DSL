@@ -1,0 +1,223 @@
+/* ---------- Table of the sounds ---------- */
+.notice {
+  width: 100%;
+  margin-top: var(--block-gap);
+  padding: 10px 12px;
+  font-size: 0.9em;
+  background: var(--primary-bg);
+  border-left: 5px solid var(--primary-border);
+}
+.notice[hidden],
+.sound-row[hidden],
+.sound-section[hidden],
+.sound-group[hidden],
+.empty-text[hidden],
+.group-nav[hidden] {
+  display: none;
+}
+.legend {
+  width: 100%;
+  margin: var(--block-gap) 0 0;
+  font-size: 0.9em;
+  color: var(--text-muted);
+}
+.group-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  width: 100%;
+  margin-top: var(--block-gap);
+}
+.group-link {
+  padding: 3px 11px;
+  font-size: 0.85em;
+  color: var(--text-color);
+  text-decoration: none;
+  background: var(--primary-bg);
+  border: 1px solid var(--primary-border);
+  border-radius: 999px;
+}
+@media (hover: hover) {
+  .group-link:hover {
+    background: var(--primary-bg-hover);
+  }
+}
+.sound-panel {
+  width: 100%;
+  margin-top: var(--block-gap);
+}
+.sound-group-title {
+  margin: 28px 0 2px;
+  font-size: 1.3em;
+  text-shadow: none;
+}
+.sound-group:first-child .sound-group-title {
+  margin-top: 8px;
+}
+.sound-group-intro,
+.sound-section-note {
+  margin: 0 0 8px;
+  font-size: 0.85em;
+  color: var(--text-muted);
+}
+.sound-section-title {
+  margin: 20px 0 4px;
+  font-size: 1em;
+}
+.sound-card {
+  background: var(--surface-color);
+  border-left: 5px solid var(--primary-border);
+}
+.sound-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2px;
+  padding: 10px 12px;
+  border-top: 1px solid var(--border-color);
+}
+.sound-row:first-child {
+  border-top: none;
+}
+.sound-id {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+  min-width: 0;
+}
+.sound-letters {
+  font-size: 1.35em;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.sound-ipa {
+  font-family: "Charis SIL", "Gentium Plus", "Noto Sans", "Segoe UI", "DejaVu Sans", Arial, sans-serif;
+  font-size: 1.05em;
+  color: var(--primary);
+}
+.sound-note {
+  margin-bottom: 6px;
+  font-size: 0.85em;
+  color: var(--text-muted);
+}
+.sound-words {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.sound-words button {
+  width: auto;
+  max-width: none;
+}
+.word {
+  padding: 4px 11px;
+  font-size: 1em;
+  font-weight: 400;
+  color: var(--text-color);
+  background: var(--primary-bg);
+  border: 1px solid transparent;
+  border-radius: 8px;
+}
+@media (hover: hover) {
+  .word:hover {
+    border-color: var(--primary-border);
+  }
+}
+.word.on {
+  color: var(--text-inverted);
+  background: var(--primary);
+}
+.word mark,
+.sound-words mark {
+  color: var(--primary);
+  font-weight: 700;
+  background: none;
+}
+.word.on mark {
+  color: inherit;
+}
+.pair {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px 4px;
+  background: var(--primary-bg);
+  border-radius: 10px;
+}
+.pair .word {
+  padding: 3px 8px;
+  background: none;
+}
+.pair .word.on {
+  background: var(--primary);
+}
+.pair-sep {
+  font-size: 0.85em;
+  color: var(--text-muted);
+}
+.play-row {
+  padding: 3px 12px;
+  font-size: 0.85em;
+  color: var(--primary);
+  background: none;
+  border: 1px solid var(--primary-border);
+  border-radius: 8px;
+}
+@media (hover: hover) {
+  .play-row:hover {
+    background: var(--primary-bg);
+  }
+}
+.empty-text {
+  width: 100%;
+  padding: 24px 0;
+  text-align: center;
+  color: var(--text-muted);
+}
+.footer-text {
+  width: 100%;
+  margin: 20px 0 8px;
+  font-size: 0.8em;
+  color: var(--text-muted);
+}
+
+/* Settings window: speed of the speech */
+.rate-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.rate-input {
+  flex: 1 1 0;
+  width: auto;
+  min-width: 0;
+  padding: 0;
+  background: none;
+  border: none;
+  accent-color: var(--primary);
+}
+.rate-output {
+  min-width: 2.4em;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+@media (min-width: 576px) {
+  .sound-row {
+    grid-template-columns: 150px 1fr;
+    gap: 2px 16px;
+  }
+  .sound-id {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+  }
+  .sound-note,
+  .sound-words {
+    grid-column: 2;
+  }
+  .sound-id {
+    grid-row: 1 / span 2;
+  }
+}

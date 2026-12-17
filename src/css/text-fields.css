@@ -1,0 +1,43 @@
+/* ---------- Search row: field and "Stop" ---------- */
+.section-block-source {
+  width: 100%;
+}
+.search-row {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+  width: 100%;
+}
+.search-input {
+  flex: 1 1 0;
+  width: auto;
+  min-width: 0;
+  height: 44px;
+  padding: 0 12px;
+  font-size: 18px;
+  text-align: left;
+  background: var(--surface-color);
+  border: 2px solid var(--border-color);
+  border-radius: 8px;
+}
+.search-input::placeholder {
+  color: var(--text-placeholder);
+}
+.search-input:focus {
+  border-color: var(--border-focus);
+}
+.search-row .stop-btn {
+  flex: none;
+  width: 44px;
+  max-width: none;
+  height: 44px;
+  border-radius: 8px;
+}
+.search-row .stop-btn .ico {
+  width: 20px;
+  height: 20px;
+}
+.search-row .stop-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

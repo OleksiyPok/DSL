@@ -1,0 +1,258 @@
+// Bron van alle klanken. Formaat:
+//   # Groep | inleiding          ## Sectie | uitleg
+//   letters | /IPA/ | uitleg | woorden | controle (optioneel)
+// In een woord markeren [ ] de letters van de rij. "a/b" is een paar. "tekst=uitspraak" past de uitgesproken tekst aan.
+// De laatste kolom is een controle voor tools/check.py ("~" betekent "of").
+
+# Klinkers | Klinkers worden met de mond open gevormd. Het Nederlands heeft korte, lange en glijdende klinkers.
+
+## Korte klinkers | Een enkele klinkerletter in een gesloten lettergreep (die op een medeklinker eindigt) is kort: man, bed, vis.
+a | /ɑ/ | kort; mond open, tong laag en achter | m[a]n k[a]t d[a]k b[a]l t[a]k | ɑ
+e | /ɛ/ | kort; mond halfopen, tong vooraan | b[e]d p[e]n m[e]t w[e]g l[e]s | ɛ
+i | /ɪ/ | kort; tussen ie en ee in | v[i]s k[i]p d[i]t [i]k p[i]t | ɪ
+o | /ɔ/ | kort; lippen rond, mond halfopen | p[o]t b[o]s k[o]p z[o]n v[o]l | ɔ
+u | /ʏ/ | kort; lippen rond, tong vooraan (niet zoals Engels "cup") | b[u]s p[u]t d[u]n n[u]l h[u]t | ʏ~ɵ
+
+## Lange klinkers | Twee letters geven een lange klinker (maan). Eén letter aan het einde van een lettergreep is ook lang (ma-ken, be-ter).
+aa | /aː/ | lang; mond wijd open, tong vooraan | m[aa]n k[aa]s r[aa]m t[aa]l n[aa]m | aː
+a | /aː/ | lang in een open lettergreep (ma-ken) | w[a]ter m[a]ken v[a]der k[a]mer j[a] | aː
+ee | /eː/ | lang; eindigt met een lichte glijklank naar ie | b[ee]n z[ee] w[ee]k g[ee]l st[ee]n | eː
+e | /eː/ | lang in een open lettergreep (le-ven) | l[e]ven z[e]ven w[e]ten g[e]ven b[e]ter | eː
+oo | /oː/ | lang; lippen rond, eindigt met een lichte glijklank naar oe | b[oo]m r[oo]d [oo]g br[oo]d h[oo]p | oː
+o | /oː/ | lang in een open lettergreep (lo-pen) | l[o]pen [o]pen [o]ver k[o]men v[o]gel | oː
+eu | /øː/ | lang; tong als bij ee, lippen rond | n[eu]s l[eu]k k[eu]ken r[eu]s sl[eu]tel | øː
+uu | /y/ | lang; tong als bij ie, lippen rond | min[uu]t f[uu]t R[uu]d G[uu]s H[uu]b | y
+u | /y/ | in een open lettergreep (nu, mu-seum) | n[u] m[u]seum men[u] min[u]ten k[u]bus | y
+ie | /i/ | lippen gespreid, tong hoog en vooraan | f[ie]ts n[ie]t br[ie]f dr[ie] l[ie]d | i
+oe | /u/ | lippen rond, tong hoog en achter | b[oe]k m[oe] st[oe]l v[oe]t h[oe]d | u
+
+## Sjwa | De sjwa komt alleen voor in lettergrepen zonder klemtoon.
+e | /ə/ | sjwa; doffe, korte klank zonder klemtoon | d[e] taf[e]l g[e]mak lop[e]n b[e]gin | ə
+
+## Tweeklanken | Een tweeklank begint bij de ene klinker en glijdt naar de andere. Ze worden met twee verschillende spellingen geschreven.
+ei | /ɛi/ | begint bij e, glijdt naar ie; ei en ij klinken hetzelfde | tr[ei]n kl[ei]n r[ei]s [ei] [ei]nd | ɛi~ɛɪ
+ij | /ɛi/ | dezelfde klank als ei, andere spelling | t[ij]d m[ij]n w[ij]n [ij]s l[ij]st | ɛi~ɛɪ
+ui | /œy/ | lippen rond; begint open, glijdt naar uu | h[ui]s m[ui]s t[ui]n [ui]t b[ui]ten | œy
+ou | /ʌu/ | begint open, glijdt naar oe; ou en au klinken hetzelfde | k[ou]d h[ou]t [ou]d g[ou]d j[ou] | ɑu~ʌu~ɔu~ʌʊ~ɑʊ
+au | /ʌu/ | dezelfde klank als ou, andere spelling | [au]to p[au]ze s[au]s s[au]na [au]gustus | ɑu~ʌu~ɔu~ʌʊ~ɑʊ
+
+## Klinkers met j of w | Aan de lange klinker wordt een j- of w-klank vastgeplakt. Vóór een klinker wordt de w gewoon uitgesproken: bou-wen.
+aai | /aːj/ | lange aa + j | s[aai] h[aai] fr[aai] dr[aai] law[aai] | aːj~aːi
+ooi | /oːj/ | lange oo + j | m[ooi] g[ooi] k[ooi] n[ooi]t d[ooi] | oːj~oːi
+oei | /uj/ | oe + j | b[oei] gr[oei] f[oei] m[oei]te bl[oei]t | uj~ui
+eeuw | /eːu/ | lange ee + oe-achtige w | l[eeuw] sn[eeuw] [eeuw] m[eeuw] g[eeuw]
+ieuw | /iu/ | ie + oe-achtige w | n[ieuw] k[ieuw] opn[ieuw] n[ieuw]s n[ieuw]jaar | iu~iw
+uw | /yu/ | uu + oe-achtige w | [uw] d[uw] r[uw] sl[uw] sch[uw]
+ouw | /ʌu/ | ou aan het einde van een woord; de w klinkt niet apart | vr[ouw] tr[ouw] j[ouw] r[ouw] g[ouw]
+auw | /ʌu/ | au aan het einde van een woord | bl[auw] l[auw] g[auw] n[auw] gr[auw]
+
+## Klinkers vóór r | Vóór de r klinken klinkers iets opener of langer, vaak met een zwakke sjwa erachter: beer [beːə̯r].
+aar | /aːr/ | lange aa + r | j[aar] h[aar] p[aar] w[aar] n[aar] | aːr
+eer | /eːr/ | ee + r; de ee klinkt wat opener | b[eer] p[eer] m[eer] l[eer] k[eer] | eːr~ɪːr
+oor | /oːr/ | oo + r | d[oor] [oor] k[oor] sp[oor] v[oor] | oːr~ɔːr
+uur | /yːr/ | uu + r | [uur] m[uur] v[uur] d[uur] h[uur] | yːr~yr
+eur | /øːr/ | eu + r | d[eur] kl[eur] g[eur] z[eur] sch[eur] | øːr
+ier | /ir/ | ie + r; wordt wat langer | h[ier] d[ier] v[ier] b[ier] plez[ier] | iːr~ir
+oer | /ur/ | oe + r; wordt wat langer | b[oer] st[oer] r[oer] v[oer] t[oer] | uːr~ur
+ar | /ɑr/ | korte a + r | [ar]m w[ar]m h[ar]t k[ar] b[ar] | ɑr
+er | /ɛr/ | korte e + r | w[er]k k[er]k b[er]g h[er]t v[er]s | ɛr
+or | /ɔr/ | korte o + r | d[or]p st[or]m w[or]m k[or]t p[or]t | ɔr
+ur | /ʏr/ | korte u + r | k[ur]k b[ur]g d[ur]f t[ur]f j[ur]k | ʏr~ɵr
+
+## Klinkers in leenwoorden | Alleen in leenwoorden, vooral uit het Frans. Veel sprekers gebruiken in plaats van een neusklinker een gewone klinker met n. Er zijn maar weinig voorbeelden.
+è, ê, ai | /ɛː/ | lange, open e | cr[è]me sc[è]ne milit[ai]r aff[ai]re amp[è]re | ɛː~ɛ
+oeu | /œː/ | lange, open eu; komt bijna alleen in deze woorden voor | [oeu]vre man[oeu]vre
+an, en | /ɑ̃/ | neusklank; lucht gaat ook door de neus | restaur[an]t croiss[an]t g[en]re ch[an]ce nu[an]ce
+on | /ɔ̃/ | neusklank; lucht gaat ook door de neus | chans[on] b[on]b[on] sal[on] pard[on]
+in, ain, um | /ɛ̃/, /œ̃/ | neusklanken; zeldzaam | bullet[in] terr[ain] parf[um]
+
+# Medeklinkers | Medeklinkers worden gevormd door de luchtstroom te hinderen met lippen, tong of keel.
+
+## Plofklanken | p, t en k worden zonder luchtstoot uitgesproken, anders dan in het Engels.
+p | /p/ | zonder luchtstoot | [p]en [p]ap ko[p] a[pp]el lo[p]en | p
+b | /b/ | stemhebbend | [b]oek [b]al [b]oom he[bb]en [b]aby | b
+t | /t/ | zonder luchtstoot; tong tegen de tandkas | [t]afel [t]as ka[t] wa[t]er nie[t] | t
+d | /d/ | stemhebbend | [d]ak [d]eur [d]aar an[d]er bo[d]em | d
+k | /k/ | zonder luchtstoot | [k]at [k]oek i[k] ba[kk]er boe[k] | k
+th | /t/ | th wordt als t gelezen | [th]ee [th]uis [th]eater [th]ema me[th]ode | t
+c | /k/ | c vóór a, o, u | [c]afé [c]ola [c]amera [c]omputer [c]adeau | k
+c | /s/ | c vóór e, i, y | [c]entrum [c]irkel [c]ent [c]itroen [c]ijfer | s
+x | /ks/ | x = k + s | ta[x]i e[x]tra e[x]pres mi[x]en bo[x] | ks
+
+## Wrijfklanken | Bij wrijfklanken wrijft de lucht door een smalle opening.
+f | /f/ | stemloos | [f]iets [f]les [f]eest ko[ff]ie lie[f] | f
+v | /v/ | stemhebbend; in Nederland vaak half stemloos | [v]is [v]uur [v]ader [v]eel le[v]en | v
+s | /s/ | stemloos | [s]ok [s]la mu[s] ta[s] ku[ss]en | s
+z | /z/ | stemhebbend; vaak half stemloos | [z]on [z]ee [z]es [z]out [z]ien | z
+ch | /x/ | schurende klank achter in de keel (geen Engelse h) | a[ch]t la[ch]en to[ch] la[ch] a[ch] | x
+g | /x/ | in het noorden meestal stemloos, dezelfde klank als ch | [g]oed [g]eel [g]aan [g]ek [g]ooien | x~ɣ
+g | /ɣ/ | zachte, stemhebbende g in het zuiden en in Vlaanderen | [g]aan li[gg]en ze[gg]en vra[g]en o[g]en | ɣ~x
+h | /ɦ/ | zachte, stemhebbende h | [h]uis [h]and [h]oed [h]eel [h]allo | h
+sj | /ʃ/ | zoals sh in Engels "shoe" | [sj]aal [sj]ouwen [sj]abloon [sj]ees [sj]orren | ʃ
+ch | /ʃ/ | in Franse leenwoorden | [ch]ef dou[ch]e ma[ch]ine [ch]auffeur [ch]ampagne | ʃ
+
+## Neusklanken en vloeiklanken
+m | /m/ | lippen dicht, lucht door de neus | [m]an [m]ama boo[m] la[m]p ha[m] | m
+n | /n/ | tongpunt tegen de tandkas, lucht door de neus | [n]eus [n]aam maa[n] tie[n] bee[n] | n
+ng | /ŋ/ | neusklank achter in de mond; de g hoor je niet | ri[ng] la[ng] jo[ng] zi[ng]en to[ng] | ŋ
+nk | /ŋk/ | ng-klank + k | ba[nk] de[nk] dra[nk] kli[nk] vo[nk] | ŋk
+nj | /ɲ/ | zachte n; tong plat tegen het gehemelte | ora[nj]e fra[nj]e Spa[nj]e a[nj]er kasta[nj]e | ɲ~nj
+l | /l/ | aan het einde van een woord iets donkerder | [l]epel [l]and va[ll]en ba[l] wo[l] | l
+r | /r/ | met de tongpunt (rollend) of achter in de keel; beide zijn goed | [r]ood [r]aam b[r]ood d[r]ie maa[r] | r
+w | /ʋ/ | tussen v en w; de onderlip raakt nauwelijks de tanden | [w]ater [w]at [w]it [w]eek [w]onen | ʋ
+j | /j/ | zoals de j in "ja" | [j]a [j]as [j]aar [j]ong [j]uni | j
+y | /j/ | in leenwoorden | [y]oga [y]oghurt [y]en [y]o[y]o [y]eti
+y | /i/ | in leenwoorden aan het einde van een woord | bab[y] hobb[y] part[y] cit[y] lobb[y] | i
+
+## Medeklinkers in leenwoorden | Deze klanken komen vooral in leenwoorden voor. Een stem van je apparaat leest ze soms op zijn Nederlands voor.
+g | /ɡ/ | harde g; alleen in leenwoorden | [g]oal [g]ospel [g]angster [g]ame [g]amer
+g | /ʒ/ | zoals de j in Frans "jour" | [g]arage etala[g]e baga[g]e horlo[g]e lo[g]e
+j | /ʒ/ | zoals de g in "garage" | [j]ournaal [j]ury [j]us bi[j]ou [j]ournalist
+tsj | /tʃ/ | t + sj | [tsj]ilpen [Tsj]echië [Tsj]aad [Tsj]etsjenië [Tsj]aikovski
+ch | /tʃ/ | Engelse ch | [ch]eck [ch]ips ma[tch] [ch]atten coa[ch]
+j | /dʒ/ | Engelse j | [j]eans [j]azz [j]am [j]eep [j]ogging
+g | /dʒ/ | Engelse g | mana[g]er [g]in [g]el teena[g]er
+(geen letter) | /ʔ/ | stemsprong: een kleine stop tussen twee klinkers | be[·]amen ge[·]acht be[·]ogen na[·]apen=na-apen be[·]ëindigen=beëindigen
+
+# Klanken aan het einde van een woord | Stemhebbende medeklinkers aan het einde van een woord worden stemloos: hond klinkt als [hɔnt]. De spelling verandert niet.
+
+## Eindklanken die stemloos worden
+d | /t/ | d aan het einde klinkt als t | hon[d] be[d] han[d] broo[d] tij[d] | t
+b | /p/ | b aan het einde klinkt als p | we[b] he[b] kra[b] clu[b] ri[b] | p
+g | /x/ | g aan het einde klinkt als ch | da[g] we[g] vla[g] ze[g] ber[g] | x
+dt | /t/ | dt in werkwoorden klinkt als t | wor[dt] vin[dt] hou[dt] klee[dt] antwoor[dt] | t
+
+## Stemassimilatie | Voor een b of d wordt een stemloze medeklinker stemhebbend. Dat hoor je in de uitspraak, maar je ziet het niet in de spelling.
+p, t, k + b, d | /b d ɡ/ | stemloze klank wordt stemhebbend | o[pd]oen o[pb]ellen za[kd]oek boe[kd]eel ui[td]oen
+f, s + b, d | /v z/ | f en s worden stemhebbend | a[fd]ak a[fb]ellen hui[sd]ier mi[sd]aad a[fb]ouwen
+
+# Medeklinkergroepen aan het begin | Spreek alle klanken uit, ook de eerste: kn = k + n, ps = p + s.
+
+## Groepen met l, r, n, m
+bl | /bl/ | b + l | [bl]ad [bl]auw [bl]ij [bl]oem [bl]ik | bl
+br | /br/ | b + r | [br]ood [br]ief [br]ug [br]oer [br]il | br
+dr | /dr/ | d + r | [dr]ie [dr]oom [dr]uif [dr]aad [dr]inken | dr
+fl | /fl/ | f + l | [fl]es [fl]ink [fl]uit [fl]at [fl]uisteren | fl
+fr | /fr/ | f + r | [fr]is [fr]uit [fr]aai [fr]iet [Fr]ans | fr
+gl | /xl/ | g (als ch) + l | [gl]as [gl]ad [gl]ijden [gl]oed [gl]imlach | xl~ɣl
+gn | /xn/ | g + n; beide klanken worden gezegd | [gn]oe [gn]uiven [gn]oom [gn]iffelen | xn~ɣn~ɡn
+gr | /xr/ | g (als ch) + r | [gr]oen [gr]oot [gr]as [gr]ijs [gr]ap | xr~ɣr
+kl | /kl/ | k + l | [kl]ein [kl]ok [kl]as [kl]eur [kl]aar | kl
+kn | /kn/ | de k wordt wél uitgesproken | [kn]ie [kn]oop [kn]ippen [kn]ap [kn]uffel | kn
+kr | /kr/ | k + r | [kr]ant [kr]aan [kr]ing [kr]uis [kr]ijgen | kr
+pl | /pl/ | p + l | [pl]ant [pl]ein [pl]at [pl]ek [pl]ank | pl
+pr | /pr/ | p + r | [pr]aten [pr]ijs [pr]ima [pr]oeven [pr]ik | pr
+sl | /sl/ | s + l | [sl]apen [sl]ot [sl]eutel [sl]im [sl]a | sl
+sm | /sm/ | s + m | [sm]al [sm]aak [sm]elten [sm]id [sm]eren | sm
+sn | /sn/ | s + n | [sn]eeuw [sn]el [sn]oep [sn]or [sn]ijden | sn
+tr | /tr/ | t + r | [tr]ein [tr]ap [tr]ui [tr]oost [tr]ouwen | tr
+vl | /vl/ | v + l | [vl]ag [vl]ieg [vl]ees [vl]oer [vl]inder | vl
+vr | /vr/ | v + r | [vr]aag [vr]ij [vr]ouw [vr]iend [vr]ucht | vr
+
+## Groepen met w
+dw | /dʋ/ | d + w; geen klinker ertussen | [dw]aas [dw]eil [dw]erg [dw]ars [dw]ingen | dʋ
+kw | /kʋ/ | k + w (niet de Engelse kw) | [kw]art [kw]aad [kw]ijt [kw]al [kw]artier | kʋ~kw
+tw | /tʋ/ | t + w; geen klinker ertussen | [tw]ee [tw]aalf [tw]intig [tw]ijfel [tw]ist | tʋ~tw
+wr | /ʋr/ | w + r | [wr]at [wr]ak [wr]eed [wr]ingen [wr]ijven | ʋr~vr
+zw | /zʋ/ | z + w; geen klinker ertussen | [zw]art [zw]aan [zw]emmen [zw]aar [zw]ijn | zʋ~zw
+
+## Groepen met s
+ps | /ps/ | de p wordt wél uitgesproken | [ps]ychologie [ps]alm [ps]eudoniem [ps]yche [ps]ychiater | ps
+sch | /sx/ | s + ch-klank; geen sj | [sch]ool [sch]ip [sch]aap [sch]oen [sch]uur | sx
+schr | /sxr/ | s + ch + r: drie klanken | [schr]ijven [schr]ift [schr]eeuw [schr]ik [schr]oef | sxr
+sf | /sf/ | s + f; weinig woorden | [sf]eer [sf]inx [sf]erisch | sf
+sk | /sk/ | s + k, zoals in het Engels | [sk]elet [sk]iën [sk]ate [sk]etch [sk]ateboard | sk
+sp | /sp/ | s + p | [sp]el [sp]in [sp]oor [sp]eld [sp]iegel | sp
+spl | /spl/ | s + p + l | [spl]itsen [spl]inter [spl]ijten [spl]itsing [spl]internieuw | spl
+spr | /spr/ | s + p + r | [spr]eken [spr]ong [spr]uit [spr]ookje [spr]ingen | spr
+st | /st/ | s + t | [st]een [st]oel [st]ad [st]er [st]il | st
+str | /str/ | s + t + r | [str]aat [str]and [str]oom [str]ik [str]eep | str
+ts | /ts/ | t + s; weinig woorden | [ts]aar [ts]unami [ts]etsevlieg | ts
+
+# Medeklinkergroepen aan het einde | Bij l of r vóór p, k, f, m of g voegen sommige sprekers een korte sjwa toe: melk klinkt dan als [mɛlək].
+
+## Groepen met t
+ft | /ft/ | f + t | li[ft] gi[ft] so[ft] schri[ft] hel[ft] | ft
+st | /st/ | s + t | ne[st] ka[st] po[st] fee[st] ku[st] | st
+cht | /xt/ | ch + t | na[cht] li[cht] lu[cht] re[cht] to[cht] | xt
+pt | /pt/ | p + t | a[pt] conce[pt] rece[pt] scri[pt] loo[pt] | pt
+kt | /kt/ | k + t | a[kt] conta[kt] dire[kt] perfe[kt] effe[kt] | kt
+lt | /lt/ | l + t | va[lt] wi[lt] sme[lt] ki[lt] bu[lt] | lt
+rt | /rt/ | r + t | ha[rt] ko[rt] spo[rt] soo[rt] taa[rt] | rt
+nt | /nt/ | n + t | te[nt] pu[nt] kra[nt] pla[nt] ka[nt] | nt
+nd | /nt/ | nd aan het einde klinkt als nt | ho[nd] ma[nd] ha[nd] wi[nd] vrie[nd] | nt
+nkt | /ŋkt/ | ng-klank + k + t | de[nkt] dri[nkt] kli[nkt] zi[nkt] sche[nkt] | ŋkt
+ngst | /ŋst/ | ng-klank + s + t; weinig woorden | a[ngst] he[ngst] jo[ngst] la[ngst] | ŋst
+rkt | /rkt/ | r + k + t; weinig woorden | ma[rkt] we[rkt] me[rkt] pa[rkt] | rkt
+rst | /rst/ | r + s + t | bo[rst] wo[rst] du[rst] ko[rst] vo[rst] | rst
+
+## Groepen met s
+ks | /ks/ | k + s | he[ks] ni[ks] stra[ks] ree[ks] | ks
+ps | /ps/ | p + s | gi[ps] mo[ps] ru[ps] chi[ps] ka[ps] | ps
+ls | /ls/ | l + s | ha[ls] po[ls] va[ls] e[ls] a[ls] | ls
+rs | /rs/ | r + s | ke[rs] ve[rs] ma[rs] koe[rs] beu[rs] | rs
+ns | /ns/ | n + s | ga[ns] ka[ns] me[ns] le[ns] we[ns] | ns
+
+## Overige groepen
+mp | /mp/ | m + p | la[mp] ka[mp] po[mp] ro[mp] da[mp] | mp
+lp | /lp/ | l + p | he[lp] hu[lp] tu[lp] sche[lp] stu[lp] | lp
+lk | /lk/ | l + k | me[lk] vo[lk] e[lk] ba[lk] ka[lk] | lk
+lf | /lf/ | l + f | e[lf] ha[lf] ze[lf] wo[lf] go[lf] | lf
+lm | /lm/ | l + m | fi[lm] he[lm] ka[lm] pa[lm] ha[lm] | lm
+lg | /lx/ | l + g (als ch) | a[lg] vo[lg] zwe[lg] Be[lg] ba[lg] | lx~lɣ
+rp | /rp/ | r + p | do[rp] ha[rp] we[rp] sche[rp] sje[rp] | rp
+rk | /rk/ | r + k | we[rk] ke[rk] pa[rk] vo[rk] ste[rk] | rk
+rf | /rf/ | r + f | ve[rf] tu[rf] du[rf] sche[rf] ko[rf] | rf
+rm | /rm/ | r + m | a[rm] wa[rm] sto[rm] wo[rm] vo[rm] | rm
+rn | /rn/ | r + n | ke[rn] hoo[rn] doo[rn] ste[rn] lantaa[rn] | rn
+rg | /rx/ | r + g (als ch) | be[rg] e[rg] zo[rg] bu[rg] me[rg] | rx~rɣ
+
+# Voor- en achtervoegsels | Onbeklemtoonde delen van woorden hebben vaste uitspraken die je moet kennen.
+
+## Voorvoegsels
+ge- | /ɣə/ | g + sjwa; zonder klemtoon | [ge]bruik [ge]mak [ge]sprek [ge]luid [ge]lukkig | ɣə~xə~ɡə
+be- | /bə/ | b + sjwa; zonder klemtoon | [be]gin [be]zoek [be]loven [be]doelen [be]stellen | bə
+ver- | /vər/ | v + sjwa + r | [ver]haal [ver]kopen [ver]geten [ver]staan [ver]jaardag | vər
+ont- | /ɔnt/ | korte o + n + t | [ont]bijt [ont]moeten [ont]staan [ont]breken [ont]dekken | ɔnt
+her- | /hɛr/ | h + korte e + r | [her]halen [her]inneren [her]vatten [her]kennen [her]stellen | hɛr
+
+## Achtervoegsels
+-en | /ə(n)/ | de n wordt in spreektaal vaak niet gezegd | lop[en] et[en] mak[en] zegg[en] vriend[en] | ə
+-ig | /əx/ | sjwa + ch-klank | aard[ig] nod[ig] rust[ig] twint[ig] hand[ig] | əx~əɣ
+-lijk | /lək/ | l + sjwa + k, niet "lijk" | moei[lijk] vro[lijk] eer[lijk] le[lijk] tijde[lijk] | lək
+-ing | /ɪŋ/ | korte i + ng | won[ing] reger[ing] verklar[ing] ervar[ing] teken[ing] | ɪŋ
+-heid | /ɦɛit/ | h + ei + t | mogelijk[heid] vrij[heid] waar[heid] gezond[heid] een[heid] | hɛit~hɛɪt
+-schap | /sxɑp/ | s + ch-klank + korte a + p | vriend[schap] weten[schap] gezel[schap] bood[schap] land[schap] | sxɑp
+-isch | /is/ | de ch hoor je niet | typ[isch] log[isch] prakt[isch] krit[isch] Belg[isch] | is
+-tie | /tsi/ | na een klinker: t + s + ie | poli[tie] tradi[tie] informa[tie] situa[tie] na[tie] | tsi
+-tie | /si/ | na een medeklinker: s + ie | vakan[tie] ac[tie] func[tie] por[tie] sec[tie] | si
+-je | /jə/ | verkleinwoord na de meeste medeklinkers | boek[je] koek[je] stuk[je] zak[je] kop[je] | jə
+-tje | /tjə/, [cə] | verkleinwoord na klinker, l, n of r; tj klinkt als tsj | ka[tje] bee[tje] praa[tje] tien[tje] poor[tje] | tj~tʲ~c
+-pje | /pjə/ | verkleinwoord na m | boom[pje] raam[pje] bloem[pje] film[pje] duim[pje] | pj
+-kje | /kjə/ | verkleinwoord na ing; weinig woorden | konin[kje] wonin[kje] kettin[kje] palin[kje] | kj
+-etje | /ətjə/ | verkleinwoord na korte klinker + l, n, r, m of ng | ball[etje] ring[etje] mann[etje] wegg[etje] pann[etje]
+-sje | /ʃə/ | verkleinwoord na s: s + je smelten samen | hui[sje] mei[sje] kaa[sje] poe[sje] glaa[sje]
+
+# Minimale paren | Woorden die op één klank na hetzelfde zijn. Luister of je het verschil hoort.
+
+## Kort of lang?
+a ↔ aa | /ɑ/ ↔ /aː/ | korte of lange a | m[a]n/m[aa]n t[a]k/t[aa]k r[a]m/r[aa]m b[a]n/b[aa]n b[a]l/b[aa]l
+e ↔ ee | /ɛ/ ↔ /eː/ | korte of lange e | b[e]d/b[ee]t p[e]n/p[ee]n l[e]s/l[ee]s t[e]n/t[ee]n b[e]k/b[ee]k
+o ↔ oo | /ɔ/ ↔ /oː/ | korte of lange o | p[o]t/p[oo]t k[o]p/k[oo]p z[o]n/z[oo]n b[o]s/b[oo]s t[o]n/t[oo]n
+i ↔ ie | /ɪ/ ↔ /i/ | korte i of ie | z[i]t/z[ie]t l[i]d/l[ie]d b[i]t/b[ie]t v[i]s/v[ie]s r[i]t/r[ie]t
+
+## Dichtbij elkaar
+u ↔ ui | /ʏ/ ↔ /œy/ | u of ui | b[u]s/b[ui]s m[u]s/m[ui]s d[u]n/d[ui]n k[u]s/k[ui]s
+eu ↔ uu | /øː/ ↔ /y/ | eu of uu | d[eu]r/d[uu]r g[eu]r/g[uu]r z[eu]r/z[uu]r sch[eu]r/sch[uu]r
+eu ↔ ui | /øː/ ↔ /œy/ | eu of ui | l[eu]k/l[ui]k k[eu]s/k[ui]s b[eu]k/b[ui]k r[eu]s/r[ui]s
+ou ↔ oe | /ʌu/ ↔ /u/ | ou of oe | g[ou]d/g[oe]d h[ou]t/h[oe]d z[ou]t/z[oe]t st[ou]t/st[oe]t
+ij ↔ ee | /ɛi/ ↔ /eː/ | ij of ee | p[ij]n/p[ee]n m[ij]n/m[ee]n l[ij]f/l[ee]f w[ij]s/w[ee]s k[ij]k/k[ee]k
+
+## Medeklinkers
+g ↔ h | /x/ ↔ /ɦ/ | schurende g of zachte h | [g]aan/[h]aan [g]oed/[h]oed [g]eel/[h]eel [g]ek/[h]ek [g]al/[h]al
+g ↔ k | /x/ ↔ /k/ | schurende g of harde k | [g]at/[k]at [g]il/[k]il [g]ooi/[k]ooi [g]as/[k]as [g]ier/[k]ier
+w ↔ v | /ʋ/ ↔ /v/ | w of v | [w]el/[v]el [w]at/[v]at [w]eer/[v]eer [w]ier/[v]ier [w]ol/[v]ol
+n ↔ ng | /n/ ↔ /ŋ/ | gewone n of ng-klank | zi[nn]en/zi[ng]en ba[n]/ba[ng] to[n]/to[ng] zi[n]/zi[ng]
+
+## Klinken hetzelfde
+d ↔ t | /t/ | d aan het einde klinkt als t: deze paren klinken hetzelfde | bon[d]/bon[t] wan[d]/wan[t] har[d]/har[t] pon[d]/pon[t] ba[d]/ba[t]
