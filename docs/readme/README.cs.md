@@ -13,7 +13,7 @@ Klepněte na ukázkové slovo a poslechněte si ho.
 - Jeden řádek na hlásku a na zápis: přepis IPA, krátké vysvětlení v nizozemštině a pět ukázkových slov.
 - Sedm skupin: samohlásky, souhlásky, hlásky na konci slova, skupiny souhlásek na začátku a na konci, předpony a přípony, minimální dvojice.
 - Barva označuje písmena patřící k hlásce; tlačítko přehraje všechna slova řádku.
-- Hledání podle písmene, značky hlásky nebo slova; volba hlasu a rychlosti.
+- Hledání slova: výslovnost z ručně kontrolovaného slovníku, automatického slovníku nebo z pravidel pravopisu; volba hlasu a rychlosti.
 - Funguje na telefonech i počítačích, ve 13 jazycích rozhraní, s 10 barevnými motivy ve čtyřech režimech.
 
 ## Nastavení
@@ -28,3 +28,5 @@ Otevřete aplikaci v prohlížeči: https://oleksiypok.github.io/DSL/. Nic se ne
 
 🌐 Available languages:  
 [العربية](README.ar.md) | [Čeština](README.cs.md) | [Deutsch](README.de.md) | [English](README.en.md) | [Español](README.es.md) | [Français](README.fr.md) | [Italiano](README.it.md) | [Nederlands](README.nl.md) | [Polski](README.pl.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [Türkçe](README.tr.md) | [Українська](README.uk.md)
+
+eSpeak NG (GPL-3.0) · wordfreq (CC BY-SA 4.0)

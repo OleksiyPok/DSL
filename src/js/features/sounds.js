@@ -21,10 +21,10 @@ function wordsHtml(token) {
   return wordButton(token);
 }
 
-function rowHtml(r) {
-  const query = [r.letters, r.ipa, r.uitleg, ...r.words.map((t) => toSpeech(t.split("=")[0]))].join(" ").toLowerCase();
+function rowHtml(r, id) {
+  const query = r.letters.toLowerCase();
   return (
-    `<div class="sound-row" data-q="${esc(query)}">` +
+    `<div class="sound-row" id="${id}" data-q="${esc(query)}">` +
     `<div class="sound-id"><span class="sound-letters">${esc(r.letters)}</span><span class="sound-ipa">${esc(r.ipa)}</span></div>` +
     `<div class="sound-body"><div class="sound-note">${esc(r.uitleg)}</div>` +
     `<div class="sound-words">${r.words.map(wordsHtml).join("")}<button class="play-row" type="button">▶</button></div></div>` +
@@ -32,8 +32,14 @@ function rowHtml(r) {
   );
 }
 
+// The sound of a row as one IPA string, or "" for rows with several sounds
+const singleIpa = (ipa) => (/^\/[^/\s,()↔]+\/$/.test(ipa) ? ipa.slice(1, -1) : "");
+const plain = (ipa) => ipa.replace(/[ːˈ]/g, "").replace("ɦ", "h");
+
 export function createSounds(ctx, speech) {
   const E = ctx.elements;
+  // "letters|sound" -> row (the first one)
+  const rowIndex = new Map();
 
   function render(groups) {
     const nav = [];
@@ -42,49 +48,49 @@ export function createSounds(ctx, speech) {
       nav.push(`<a class="group-link" href="#${id}" data-target="${id}">${esc(g.title)}</a>`);
       const sections = g.sections
         .map(
-          (s) =>
+          (s, si) =>
             `<div class="sound-section">` +
             (s.title ? `<h3 class="sound-section-title">${esc(s.title)}</h3>` : "") +
             (s.note ? `<p class="sound-section-note">${esc(s.note)}</p>` : "") +
-            `<div class="sound-card">${s.rows.map(rowHtml).join("")}</div></div>`,
+            `<div class="sound-card">${s.rows.map((r, ri) => rowHtml(r, `row-${gi}-${si}-${ri}`)).join("")}</div></div>`,
         )
         .join("");
       return `<section class="sound-group" id="${id}"><h2 class="sound-group-title">${esc(g.title)}</h2>${g.intro ? `<p class="sound-group-intro">${esc(g.intro)}</p>` : ""}${sections}</section>`;
     });
+    rowIndex.clear();
+    groups.forEach((g, gi) =>
+      g.sections.forEach((sec, si) =>
+        sec.rows.forEach((r, ri) => {
+          const ipa = singleIpa(r.ipa);
+          if (!ipa || /[+↔]/.test(r.letters)) return;
+          r.letters.split(",").forEach((l) => {
+            const key = `${l.trim().replace(/^-|-$/g, "").toLowerCase()}|${plain(ipa)}`;
+            if (!rowIndex.has(key)) rowIndex.set(key, { id: `row-${gi}-${si}-${ri}`, note: r.uitleg });
+          });
+        }),
+      ),
+    );
     E.groupNav.innerHTML = nav.join("");
     E.soundPanel.innerHTML = out.join("");
   }
 
-  function filter() {
-    const q = E.searchInput.value.trim().toLowerCase();
-    let any = false;
-    E.soundPanel.querySelectorAll(".sound-section").forEach((section) => {
-      let shown = 0;
-      section.querySelectorAll(".sound-row").forEach((row) => {
-        const match = !q || row.dataset.q.includes(q);
-        row.hidden = !match;
-        if (match) shown++;
-      });
-      section.hidden = !shown;
-      if (shown) any = true;
-    });
-    E.soundPanel.querySelectorAll(".sound-group").forEach((group) => {
-      group.hidden = !group.querySelector(".sound-section:not([hidden])");
-    });
-    E.groupNav.hidden = Boolean(q);
-    E.emptyText.hidden = any;
+  // The row of the table for a group of letters and its sound
+  const findRow = (letters, ipa) => rowIndex.get(`${letters}|${plain(ipa)}`) || null;
+
+  function showRow(id) {
+    const row = document.getElementById(id);
+    if (!row) return;
+    row.scrollIntoView({ block: "center", behavior: "smooth" });
+    row.classList.remove("flash");
+    void row.offsetWidth;
+    row.classList.add("flash");
   }
 
   function updateTexts(t) {
-    if (t.searchPlaceholder) {
-      E.searchInput.placeholder = t.searchPlaceholder;
-      E.searchInput.setAttribute("aria-label", t.searchPlaceholder);
-    }
     const set = (el, value) => {
       if (el && value) el.textContent = value;
     };
     set(E.legendText, t.legendText);
-    set(E.emptyText, t.nothingFound);
     set(E.footerText, t.footerText);
     if (t.stopBtnTitle && E.stopBtn) {
       E.stopBtn.title = t.stopBtnTitle;
@@ -110,8 +116,6 @@ export function createSounds(ctx, speech) {
       e.preventDefault();
       document.getElementById(link.dataset.target)?.scrollIntoView({ block: "start" });
     });
-    E.searchInput.addEventListener("input", filter);
-    E.searchForm.addEventListener("submit", (e) => e.preventDefault());
 
     try {
       const res = await fetch(SOUNDS_URL);
@@ -125,5 +129,5 @@ export function createSounds(ctx, speech) {
     }
   }
 
-  return { init, updateTexts };
+  return { init, updateTexts, findRow, showRow };
 }

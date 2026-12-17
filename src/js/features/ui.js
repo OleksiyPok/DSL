@@ -3,6 +3,7 @@ import { EventTypes } from "../core/event-types.js";
 import { createAppMenu } from "./app-menu.js";
 import { createHelp } from "./help.js";
 import { closeLiveLists } from "./live-select.js";
+import { createLookup } from "./lookup.js";
 import { createModalHistory, createModals } from "./modals.js";
 import { updateModalSnap } from "./scroll-steps.js";
 import { createSounds } from "./sounds.js";
@@ -20,6 +21,7 @@ export function createUI({ bus, store, config, langLoader, utils }) {
     appMenu.updateTexts(texts);
     speech.updateTexts(texts);
     sounds.updateTexts(texts);
+    lookup.updateTexts(texts);
   };
   const { elements } = ctx;
 
@@ -28,6 +30,7 @@ export function createUI({ bus, store, config, langLoader, utils }) {
   const theme = createTheme(ctx);
   const speech = createSpeech(ctx, { onChange: saveFromUI });
   const sounds = createSounds(ctx, speech);
+  const lookup = createLookup(ctx, speech, sounds);
   const help = createHelp(ctx);
   const labels = createUiLabels(ctx);
   const settingsWindow = createModals({ elements });
@@ -140,6 +143,7 @@ export function createUI({ bus, store, config, langLoader, utils }) {
     bindWindows();
     speech.init();
     sounds.init();
+    lookup.init();
     appMenu.init();
     bindEventSubscriptions();
   }

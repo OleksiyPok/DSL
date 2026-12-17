@@ -13,7 +13,7 @@ Click an example word and hear it.
 - One row per sound and per spelling: IPA transcription, a short explanation in Dutch and five example words.
 - Seven groups: vowels, consonants, sounds at the end of a word, consonant clusters at the beginning and at the end, prefixes and suffixes, minimal pairs.
 - Colour marks the letters that belong to the sound; a button plays all words of a row.
-- Search by letter, sound symbol or word; choice of voice and speed.
+- Word lookup: pronunciation from a hand-checked dictionary, an automatic one or spelling rules; choice of voice and speed.
 - Works on phones and computers, in 13 interface languages, with 10 colour themes in four modes.
 
 ## Settings
@@ -28,3 +28,5 @@ Open the app in your browser: https://oleksiypok.github.io/DSL/. Nothing needs t
 
 🌐 Available languages:  
 [العربية](docs/readme/README.ar.md) | [Čeština](docs/readme/README.cs.md) | [Deutsch](docs/readme/README.de.md) | [English](docs/readme/README.en.md) | [Español](docs/readme/README.es.md) | [Français](docs/readme/README.fr.md) | [Italiano](docs/readme/README.it.md) | [Nederlands](docs/readme/README.nl.md) | [Polski](docs/readme/README.pl.md) | [Português](docs/readme/README.pt.md) | [Русский](docs/readme/README.ru.md) | [Türkçe](docs/readme/README.tr.md) | [Українська](docs/readme/README.uk.md)
+
+eSpeak NG (GPL-3.0) · wordfreq (CC BY-SA 4.0)

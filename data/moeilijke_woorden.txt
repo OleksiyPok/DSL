@@ -1,0 +1,213 @@
+// Handmatig gecontroleerd woordenboek van moeilijke woorden. Formaat:
+//   ## Groep
+//   woord | /IPA/ | tip (optioneel, in het Nederlands)
+// De IPA volgt het Nederlands in Nederland. ˈ staat vóór de beklemtoonde lettergreep. Deze woorden gaan boven de automatische transcriptie.
+
+## Klinkers die apart gezegd worden (ë, ï, hiaat)
+museum | /myˈzeːjʏm/ | Tussen ee en u hoor je een korte j.
+theater | /teˈjaːtər/ | Tussen e en a hoor je een korte j; de klemtoon ligt op -a-.
+idee | /iˈdeː/
+ideeën | /iˈdeːjən/ | ëe-spelling: de trema scheidt de klinkers; er komt een j-klank tussen.
+zeeën | /ˈzeːjən/
+reëel | /reˈjeːl/
+beëindigen | /bəˈʔɛindəxən/ | Tussen be- en -ëin- hoor je een korte stemsprong.
+ruïne | /ryˈinə/
+reünie | /reˈyni/
+mozaïek | /mozaˈik/
+naïef | /naˈif/
+Europa | /øːˈroːpaː/
+euro | /ˈøːroː/
+cadeau | /kaːˈdoː/
+bureau | /byˈroː/
+trottoir | /trɔˈtʋaːr/
+
+## Klinkers met w
+eeuw | /eːu/ | De w klinkt als een korte oe.
+leeuw | /leːu/
+sneeuw | /sneːu/
+nieuw | /niu/
+nieuws | /nius/
+vrouw | /vrʌu/
+mevrouw | /məˈvrʌu/
+bouwen | /ˈbʌuʋən/ | Vóór een klinker klinkt de w als een gewone w.
+trouwen | /ˈtrʌuʋən/
+duwen | /ˈdyʋən/
+schaduw | /ˈsxaːdyu/
+nauw | /nʌu/
+
+## Tweeklanken
+ruiter | /ˈrœytər/
+uitspraak | /ˈœytspraːk/
+uitgaan | /ˈœytxaːn/
+huis | /hœys/
+huisje | /ˈhœyʃə/ | -sje: de s en j smelten samen tot sj.
+meisje | /ˈmɛiʃə/
+kruis | /krœys/
+tijdens | /ˈtɛidəns/
+kijken | /ˈkɛikən/
+bijvoorbeeld | /bɛiˈvoːrbeːlt/
+auto | /ˈʌutoː/
+sauna | /ˈsʌunaː/
+pauze | /ˈpʌuzə/
+augustus | /ʌuˈxʏstʏs/
+Europa | /øːˈroːpaː/
+
+## Medeklinkergroepen aan het begin
+schrijven | /ˈsxrɛivən/ | sch = s + ch-klank, dan r: drie klanken.
+schrift | /sxrɪft/
+scheiden | /ˈsxɛidən/
+school | /sxoːl/
+schoen | /sxun/
+scholier | /sxoːˈlir/
+schuur | /sxyr/
+sprookje | /ˈsproːkjə/
+strand | /strɑnt/
+splinter | /ˈsplɪntər/
+kwart | /kʋɑrt/
+twaalf | /tʋaːlf/
+twintig | /ˈtʋɪntəx/
+zwart | /zʋɑrt/
+dwaas | /dʋaːs/
+wreed | /ʋreːt/
+knie | /kni/ | De k wordt uitgesproken.
+gnoe | /xnu/
+psychiater | /psiˈxjaːtər/ | De p wordt uitgesproken.
+
+## Medeklinkergroepen aan het einde
+slechtst | /slɛxst/
+angstig | /ˈɑŋstəx/
+kunstschilder | /ˈkʏnstsxɪldər/
+nacht | /nɑxt/
+acht | /ɑxt/
+dochter | /ˈdɔxtər/
+lachen | /ˈlɑxən/
+werk | /ʋɛrk/
+melk | /mɛlk/
+kerk | /kɛrk/
+markt | /mɑrkt/
+herfst | /hɛrfst/
+dienst | /dinst/
+kunst | /kʏnst/
+
+## Voorvoegsels en achtervoegsels
+vergeten | /vərˈxeːtən/ | ver- is zwak: v + sjwa + r.
+verhaal | /vərˈhaːl/
+verjaardag | /vərˈjaːrdɑx/
+beginnen | /bəˈxɪnən/
+bezoek | /bəˈzuk/
+gebruik | /xəˈbrœyk/
+gebruiken | /xəˈbrœykən/
+gezellig | /xəˈzɛləx/
+gemeente | /xəˈmeːntə/
+ongeveer | /ɔnxəˈveːr/
+ontmoeten | /ɔntˈmutən/
+herhalen | /hɛrˈhaːlən/
+moeilijk | /ˈmujlək/ | -lijk klinkt als lək.
+natuurlijk | /naːˈtyrlək/
+eigenlijk | /ˈɛixənlək/
+wetenschappelijk | /ˌʋeːtənˈsxɑpələk/
+mogelijkheid | /ˈmoːxələkˌhɛit/
+vrijheid | /ˈvrɛihɛit/
+wetenschap | /ˈʋeːtənsxɑp/
+nodig | /ˈnoːdəx/ | -ig klinkt als əx.
+rustig | /ˈrʏstəx/
+zeventig | /ˈzeːvəntəx/
+typisch | /ˈtipis/ | -isch: de ch hoor je niet.
+logisch | /ˈloːxis/
+praktisch | /ˈprɑktis/
+informatie | /ɪnfɔrˈmaːtsi/ | -tie klinkt als tsi na een klinker.
+politie | /poːˈlitsi/
+positie | /poːˈzitsi/
+traditie | /traːˈditsi/
+natie | /ˈnaːtsi/
+situatie | /sityˈaːtsi/
+vakantie | /vaːˈkɑnsi/ | -tie klinkt als si na een medeklinker.
+actie | /ˈɑksi/
+functie | /ˈfʏŋksi/
+portie | /ˈpɔrsi/
+sectie | /ˈsɛksi/
+politiek | /poːliˈtik/
+
+## Samenstellingen en klemtoon
+ziekenhuis | /ˈzikənˌhœys/
+boekenkast | /ˈbukənˌkɑst/
+burgemeester | /ˌbʏrxəˈmeːstər/
+tegenwoordig | /ˌteːxənˈʋoːrdəx/
+tegelijk | /təˈxəlɛik/
+alsjeblieft | /ˌɑlʃəˈblift/
+alstublieft | /ˌɑlstyˈblift/
+Scheveningen | /ˈsxeːvəˌnɪŋən/
+Tsjechië | /ˈtʃɛxiə/
+
+## Stemassimilatie en n-assimilatie
+zakdoek | /ˈzɑɡduk/ | k vóór d wordt stemhebbend: [ɡ].
+opdoen | /ˈɔbdun/
+afdak | /ˈɑvdɑk/
+misdaad | /ˈmɪzdaːt/
+aanbieden | /ˈaːmbidən/ | n vóór b klinkt als m.
+
+## Getallen, dagen en maanden
+negentien | /ˈneːxəntin/
+zeventien | /ˈzeːvəntin/
+vijftien | /ˈvɛiftin/
+achtentwintig | /ˌɑxtənˈtʋɪntəx/
+honderd | /ˈhɔndərt/
+duizend | /ˈdœyzənt/
+januari | /ˌjaːnyˈaːri/
+februari | /ˌfeːbryˈaːri/
+donderdag | /ˈdɔndərdɑx/
+woensdag | /ˈʋunsdɑx/
+vrijdag | /ˈvrɛidɑx/
+zaterdag | /ˈzaːtərdɑx/
+
+## Franse leenwoorden
+restaurant | /rɛstoːˈrɑnt/
+garage | /xaːˈraːʒə/
+genre | /ˈʒɑ̃rə/
+bagage | /baːˈxaːʒə/
+horloge | /hɔrˈloːʒə/
+logeren | /loːˈʒeːrən/
+journaal | /ʒurˈnaːl/
+jury | /ˈʒyri/
+bijou | /biˈʒu/
+douche | /duʃ/
+machine | /maːˈʃinə/
+chef | /ʃɛf/
+chauffeur | /ʃoːˈføːr/
+champagne | /ʃɑmˈpɑɲə/
+café | /kaːˈfeː/
+crème | /krɛːm/
+ballet | /bɑˈlɛt/
+balkon | /bɑlˈkɔn/
+salon | /saːˈlɔn/
+pardon | /pɑrˈdɔn/
+genie | /ʒeˈni/
+vaccin | /vɑkˈsin/
+sjaal | /ʃaːl/
+sjabloon | /ʃɑˈbloːn/
+
+## Engelse leenwoorden
+computer | /kɔmˈpjutər/
+jeans | /dʒins/
+jazz | /dʒɛs/
+manager | /ˈmɛnɛdʒər/
+jeep | /dʒip/
+team | /tim/
+sandwich | /ˈsɛntʋɪtʃ/
+hamburger | /ˈhɑmbʏrxər/
+e-mail | /ˈimeːl/
+weekend | /ˈʋikɛnt/
+baby | /ˈbeːbi/
+hobby | /ˈhɔbi/
+party | /ˈpɑrti/
+city | /ˈsɪti/
+lobby | /ˈlɔbi/
+checken | /ˈtʃɛkən/
+chips | /tʃɪps/
+coach | /koːtʃ/
+match | /mɛtʃ/
+yoga | /ˈjoːxaː/
+yoghurt | /ˈjoːxʏrt/
+goal | /ɡoːl/
+gangster | /ˈɡɛŋstər/
+game | /ɡeːm/

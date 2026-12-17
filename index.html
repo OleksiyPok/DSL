@@ -157,25 +157,28 @@
         </div>
 
         <div class="section-block-source">
-          <form class="search-row" id="searchForm" role="search" autocomplete="off">
+          <form class="search-row" id="lookupForm" role="search" autocomplete="off">
             <input
-              type="search"
-              id="searchInput"
+              type="text"
+              id="lookupInput"
               class="search-input"
+              lang="nl"
               autocomplete="off"
               autocapitalize="none"
               autocorrect="off"
               spellcheck="false"
               enterkeyhint="search"
-              maxlength="60"
-              placeholder="Search a sound or word…"
-              aria-label="Search a sound or word…"
+              maxlength="40"
+              placeholder="Dutch word"
+              aria-label="Dutch word"
             />
+            <button type="submit" id="lookupBtn" class="search-btn">Look up</button>
             <button type="button" id="stopBtn" class="icon-btn stop-btn" title="Stop" aria-label="Stop">
               <svg class="ico" aria-hidden="true"><use href="#i-stop" /></svg>
             </button>
           </form>
         </div>
+        <div class="lookup-result" id="lookupResult" aria-live="polite"></div>
         <div class="notice" id="notice" role="status" hidden></div>
         <p class="legend" id="legendText"></p>
         <nav class="group-nav" id="groupNav"></nav>
@@ -247,6 +250,7 @@
           <p class="about-description" id="aboutDescription">
             A table of Dutch sounds with example words that can be played aloud.
           </p>
+          <p class="about-author">eSpeak NG (GPL-3.0) · wordfreq (CC BY-SA 4.0)</p>
           <p class="about-author">
             <span id="aboutAuthorLabel">Author</span>:
             <a

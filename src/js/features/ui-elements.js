@@ -29,8 +29,10 @@ export const SELECTORS = {
   rateLabel: "#rateLabel",
 
   // Main screen
-  searchForm: "#searchForm",
-  searchInput: "#searchInput",
+  lookupForm: "#lookupForm",
+  lookupInput: "#lookupInput",
+  lookupBtn: "#lookupBtn",
+  lookupResult: "#lookupResult",
   stopBtn: "#stopBtn",
   notice: "#notice",
   groupNav: "#groupNav",

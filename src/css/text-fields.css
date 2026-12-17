@@ -41,3 +41,13 @@
   opacity: 0.5;
   cursor: not-allowed;
 }
+.search-btn {
+  flex: none;
+  width: auto;
+  min-width: 80px;
+  max-width: none;
+  height: 44px;
+  padding: 0 14px;
+  font-size: 16px;
+  border-radius: 8px;
+}

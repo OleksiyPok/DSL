@@ -13,7 +13,7 @@ Bir örnek sözcüğe tıklayın ve dinleyin.
 - Her ses ve her yazım için bir satır: IPA gösterimi, Felemenkçe kısa açıklama ve beş örnek sözcük.
 - Yedi grup: ünlüler, ünsüzler, sözcük sonundaki sesler, başta ve sonda ünsüz kümeleri, ön ekler ve son ekler, en az çiftler.
 - Renk, sese ait harfleri işaretler; bir düğme satırdaki tüm sözcükleri oynatır.
-- Harfe, ses simgesine veya sözcüğe göre arama; ses ve hız seçimi.
+- Sözcük arama: elle denetlenmiş sözlükten, otomatik sözlükten veya yazım kurallarından telaffuz; ses ve hız seçimi.
 - Telefonlarda ve bilgisayarlarda, 13 arayüz dilinde, dört modda 10 renk temasıyla çalışır.
 
 ## Ayarlar
@@ -28,3 +28,5 @@ Uygulamayı tarayıcınızda açın: https://oleksiypok.github.io/DSL/. Hiçbir 
 
 🌐 Available languages:  
 [العربية](README.ar.md) | [Čeština](README.cs.md) | [Deutsch](README.de.md) | [English](README.en.md) | [Español](README.es.md) | [Français](README.fr.md) | [Italiano](README.it.md) | [Nederlands](README.nl.md) | [Polski](README.pl.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [Türkçe](README.tr.md) | [Українська](README.uk.md)
+
+eSpeak NG (GPL-3.0) · wordfreq (CC BY-SA 4.0)

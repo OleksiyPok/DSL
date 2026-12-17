@@ -1,7 +1,7 @@
 // Constants and the default settings (config/config.json).
 
 // Shown on the main screen (change it with every change of the app)
-export const APP_VERSION = "0.3.0";
+export const APP_VERSION = "0.4.0";
 
 // Key of the saved settings in localStorage
 export const STORAGE_KEY = "DSL-settings";
@@ -52,3 +52,6 @@ export function createConfig() {
 
   return { PATHS, UI_LANGS, load };
 }
+
+// Pronunciation dictionary (made by tools/woordenboek.py)
+export const DICTIONARY_URL = "src/data/woordenboek.json";
