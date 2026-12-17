@@ -26,21 +26,6 @@
 .search-input:focus {
   border-color: var(--border-focus);
 }
-.search-row .stop-btn {
-  flex: none;
-  width: 44px;
-  max-width: none;
-  height: 44px;
-  border-radius: 8px;
-}
-.search-row .stop-btn .ico {
-  width: 20px;
-  height: 20px;
-}
-.search-row .stop-btn:disabled {
-  opacity: 0.5;
-  cursor: not-allowed;
-}
 .search-btn {
   flex: none;
   width: auto;

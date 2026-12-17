@@ -55,7 +55,7 @@ export function createSounds(ctx, speech) {
             `<div class="sound-card">${s.rows.map((r, ri) => rowHtml(r, `row-${gi}-${si}-${ri}`)).join("")}</div></div>`,
         )
         .join("");
-      return `<section class="sound-group" id="${id}"><h2 class="sound-group-title">${esc(g.title)}</h2>${g.intro ? `<p class="sound-group-intro">${esc(g.intro)}</p>` : ""}${sections}</section>`;
+      return `<section class="sound-group" id="${id}"><h2 class="sound-group-title"><button type="button" class="group-toggle" aria-expanded="true" aria-controls="${id}-body"><span class="group-chevron" aria-hidden="true"></span>${esc(g.title)}</button></h2><div class="sound-group-body" id="${id}-body">${g.intro ? `<p class="sound-group-intro">${esc(g.intro)}</p>` : ""}${sections}</div></section>`;
     });
     rowIndex.clear();
     groups.forEach((g, gi) =>
@@ -77,9 +77,16 @@ export function createSounds(ctx, speech) {
   // The row of the table for a group of letters and its sound
   const findRow = (letters, ipa) => rowIndex.get(`${letters}|${plain(ipa)}`) || null;
 
+  function setCollapsed(group, collapsed) {
+    group.classList.toggle("collapsed", collapsed);
+    group.querySelector(".group-toggle")?.setAttribute("aria-expanded", String(!collapsed));
+  }
+
   function showRow(id) {
     const row = document.getElementById(id);
     if (!row) return;
+    const group = row.closest(".sound-group");
+    if (group) setCollapsed(group, false);
     row.scrollIntoView({ block: "center", behavior: "smooth" });
     row.classList.remove("flash");
     void row.offsetWidth;
@@ -92,29 +99,35 @@ export function createSounds(ctx, speech) {
     };
     set(E.legendText, t.legendText);
     set(E.footerText, t.footerText);
-    if (t.stopBtnTitle && E.stopBtn) {
-      E.stopBtn.title = t.stopBtnTitle;
-      E.stopBtn.setAttribute("aria-label", t.stopBtnTitle);
-    }
     E.soundPanel.querySelectorAll(".play-row").forEach((b) => {
-      b.title = t.playAllTitle || "";
-      b.setAttribute("aria-label", t.playAllTitle || "");
+      b.dataset.playTitle = t.playAllTitle || "";
+      const label = b.classList.contains("playing") ? t.stopBtnTitle || "" : t.playAllTitle || "";
+      b.title = label;
+      b.setAttribute("aria-label", label);
     });
     ctx.loadError = t.loadErrorText;
   }
 
   async function init() {
     E.soundPanel.addEventListener("click", (e) => {
+      const toggle = e.target.closest(".group-toggle");
+      if (toggle) {
+        const group = toggle.closest(".sound-group");
+        return setCollapsed(group, !group.classList.contains("collapsed"));
+      }
       const word = e.target.closest(".word");
       if (word) return speech.playOne(word);
       const play = e.target.closest(".play-row");
-      if (play) speech.playRow([...play.parentNode.querySelectorAll(".word")]);
+      if (play) speech.playRow([...play.parentNode.querySelectorAll(".word")], play);
     });
     E.groupNav.addEventListener("click", (e) => {
       const link = e.target.closest(".group-link");
       if (!link) return;
       e.preventDefault();
-      document.getElementById(link.dataset.target)?.scrollIntoView({ block: "start" });
+      const group = document.getElementById(link.dataset.target);
+      if (!group) return;
+      setCollapsed(group, false);
+      group.scrollIntoView({ block: "start" });
     });
 
     try {

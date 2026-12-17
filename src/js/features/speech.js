@@ -12,6 +12,7 @@ export function createSpeech(ctx, { onChange }) {
   let preferred = "";
   let runId = 0;
   let activeBtn = null;
+  let rowBtn = null;
   let texts = {};
 
   const langOf = (v) => (v.lang || "").toLowerCase().replace("_", "-");
@@ -111,10 +112,20 @@ export function createSpeech(ctx, { onChange }) {
     synth.speak(u);
   }
 
+  function releaseRow() {
+    if (!rowBtn) return;
+    rowBtn.textContent = "▶";
+    rowBtn.classList.remove("playing");
+    rowBtn.title = rowBtn.dataset.playTitle || "";
+    rowBtn.setAttribute("aria-label", rowBtn.title);
+    rowBtn = null;
+  }
+
   function stop() {
     runId++;
     if (supported) synth.cancel();
     clearActive();
+    releaseRow();
   }
 
   function playOne(btn) {
@@ -124,12 +135,22 @@ export function createSpeech(ctx, { onChange }) {
   }
 
   // All the words of a row, one after another
-  function playRow(buttons) {
+  function playRow(buttons, ctrl) {
     if (!supported) return;
+    if (ctrl && ctrl === rowBtn) return stop();
     stop();
     const id = runId;
+    if (ctrl) {
+      rowBtn = ctrl;
+      ctrl.dataset.playTitle = ctrl.title;
+      ctrl.textContent = "■";
+      ctrl.classList.add("playing");
+      ctrl.title = texts.stopBtnTitle || "";
+      ctrl.setAttribute("aria-label", ctrl.title);
+    }
     (function next(i) {
-      if (id !== runId || i >= buttons.length) return;
+      if (id !== runId) return;
+      if (i >= buttons.length) return releaseRow();
       speak(buttons[i].dataset.say, buttons[i], () => setTimeout(() => next(i + 1), PAUSE_MS));
     })(0);
   }
@@ -152,11 +173,8 @@ export function createSpeech(ctx, { onChange }) {
       showRate();
       onChange();
     });
-    E.stopBtn.addEventListener("click", stop);
-
     if (!supported) {
       E.voiceSelect.disabled = true;
-      E.stopBtn.disabled = true;
       renderNotice();
       return;
     }

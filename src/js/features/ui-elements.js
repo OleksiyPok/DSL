@@ -33,7 +33,6 @@ export const SELECTORS = {
   lookupInput: "#lookupInput",
   lookupBtn: "#lookupBtn",
   lookupResult: "#lookupResult",
-  stopBtn: "#stopBtn",
   notice: "#notice",
   groupNav: "#groupNav",
   legendText: "#legendText",

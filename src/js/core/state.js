@@ -34,7 +34,7 @@ export function createState({ bus, config }) {
   function clampRate(value, fallback) {
     const n = Number(value);
     const v = Number.isFinite(n) && value !== "" && value !== null ? n : Number(fallback);
-    return Math.min(1.2, Math.max(0.5, Math.round((Number.isFinite(v) ? v : 0.8) * 10) / 10));
+    return Math.min(1.2, Math.max(0.5, Math.round((Number.isFinite(v) ? v : 1) * 10) / 10));
   }
 
   // Complete, checked settings: saved values on top of the defaults

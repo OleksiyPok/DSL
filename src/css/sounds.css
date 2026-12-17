@@ -54,6 +54,35 @@
 .sound-group:first-child .sound-group-title {
   margin-top: 8px;
 }
+.group-toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  max-width: none;
+  padding: 6px 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+.group-chevron {
+  flex: none;
+  width: 0.5em;
+  height: 0.5em;
+  border-inline-end: 2px solid currentColor;
+  border-block-end: 2px solid currentColor;
+  transform: rotate(45deg);
+  transition: transform 0.15s;
+}
+.sound-group.collapsed .group-chevron {
+  transform: rotate(-45deg);
+}
+.sound-group.collapsed .sound-group-body {
+  display: none;
+}
 .sound-group-intro,
 .sound-section-note {
   margin: 0 0 8px;
